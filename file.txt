@@ -1,0 +1,12 @@
+Available PDFs:
+1. report.pdf
+2. notes.pdf
+3. invoice.pdf
+
+Enter file number to add (0 to finish): 1
+Enter file number to add (0 to finish): 3
+Enter file number to add (0 to finish): 0
+
+Selected files:
+1. report.pdf
+2. invoice.pdf
